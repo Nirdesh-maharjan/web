@@ -8,7 +8,7 @@ export default function Contact() {
       <motion.div
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}
-        className="bg-black shadow-xl rounded-2xl p-10 w-full max-w-lg"
+        className="bg-white shadow-xl rounded-2xl p-10 w-full max-w-lg"
       >
         <h1 className="text-3xl font-bold mb-6 text-center">Contact Us</h1>
 

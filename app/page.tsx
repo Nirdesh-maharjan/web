@@ -30,7 +30,6 @@ const products = [
 export default function Home() {
   return (
     <main className="bg-white text-gray-900 overflow-x-hidden">
-          <Navbar />
 
       {/* ================= HERO SECTION ================= */}
       <section className="relative h-screen flex items-center justify-center">
