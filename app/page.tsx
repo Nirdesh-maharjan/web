@@ -1,6 +1,6 @@
 "use client";
 
-import Navbar from "@/components/Navbar1/page";
+import Navbar from "@/components/Navbar/page";
 import { motion } from "framer-motion";
 import { div } from "framer-motion/client";
 import Image from "next/image";
@@ -29,8 +29,9 @@ const products = [
 
 export default function Home() {
   return (
-    
     <main className="bg-white text-gray-900 overflow-x-hidden">
+          <Navbar />
+
       {/* ================= HERO SECTION ================= */}
       <section className="relative h-screen flex items-center justify-center">
         <Image

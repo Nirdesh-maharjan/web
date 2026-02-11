@@ -1,37 +1,42 @@
-import Navbar from "@/components/Navbar1/page";
-export default function Login() {
-    return (
+"use client";
 
-        <div>
-            <Navbar />
-            <div className="flex items-center justify-center h-screen">
-            <div className="bg-gray-400 p-8 rounded shadow-md w-full max-w-md hover:bg-gray-500 transition duration-300 cursor-pointer">
-                <h2 className="text-2xl font-bold mb-6 text-center">Login</h2>
-                <form>
-                    <div className="mb-4">
-                        <label className="block text-gray-700 text-sm font-bold mb-2" htmlFor="username">
-                            Username
-                        </label>
-                        <input  className="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" id="username" type="text" placeholder="Username" />  
-                    </div>
-                    <div className="mb-6">
-                        <label className="block text-gray-700 text-sm font-bold mb-2" htmlFor="password">
-                            Password
-                        </label>
-                        <input className="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 mb-3 leading-tight focus:outline-none focus:shadow-outline" id="password" type="password" placeholder="********" />
-                        <a className="inline-block align-baseline font-bold text-sm text-blue-500 hover:text-blue-800" href="#">
-                            Forgot Password?
-                        </a>
-                    </div>
-                    <div className=" items-center justify-between">
-                        <button className="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline" type="button">
-                            Login 
-                        </button>
-                        
-                    </div>
-                </form>
-            </div>
-        </div>
-        </div>
-    );
+import { motion } from "framer-motion";
+import Link from "next/link";
+
+export default function Login() {
+  return (
+    <main className="min-h-screen flex items-center justify-center px-6">
+      <motion.div
+        initial={{ opacity: 0, y: 40 }}
+        animate={{ opacity: 1, y: 0 }}
+        className="bg-white shadow-xl rounded-2xl p-10 w-full max-w-md"
+      >
+        <h1 className="text-3xl font-bold mb-6 text-center">Login</h1>
+
+        <form className="space-y-4">
+          <input
+            type="email"
+            placeholder="Email"
+            className="w-full border p-3 rounded-lg"
+          />
+          <input
+            type="password"
+            placeholder="Password"
+            className="w-full border p-3 rounded-lg"
+          />
+
+          <button className="w-full bg-black text-white py-3 rounded-lg hover:scale-105 transition">
+            Login
+          </button>
+        </form>
+
+        <p className="text-center mt-4 text-sm">
+          Don’t have an account?{" "}
+          <Link href="/signup" className="font-semibold">
+            Sign Up
+          </Link>
+        </p>
+      </motion.div>
+    </main>
+  );
 }

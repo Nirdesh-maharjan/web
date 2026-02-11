@@ -1,14 +1,16 @@
 "use client";
 
+import Navbar from "@/components/Navbar/page";
 import { motion } from "framer-motion";
 import Image from "next/image";
 
 export default function AboutPage() {
   return (
     <main className="bg-white text-gray-900 overflow-x-hidden">
-
+        <Navbar />
       {/* ================= HERO ================= */}
       <section className="relative h-[70vh] flex items-center justify-center">
+
         <Image
           src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b"
           alt="Company"
