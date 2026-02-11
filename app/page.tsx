@@ -1,7 +1,10 @@
 "use client";
 
+import Navbar from "@/components/Navbar1/page";
 import { motion } from "framer-motion";
+import { div } from "framer-motion/client";
 import Image from "next/image";
+
 
 const products = [
   {
@@ -26,8 +29,8 @@ const products = [
 
 export default function Home() {
   return (
+    
     <main className="bg-white text-gray-900 overflow-x-hidden">
-
       {/* ================= HERO SECTION ================= */}
       <section className="relative h-screen flex items-center justify-center">
         <Image
@@ -41,7 +44,7 @@ export default function Home() {
         <motion.div
           initial={{ opacity: 0, y: 60 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1 }}
+          transition={{ duration: 3 }}
           className="relative z-10 text-center text-white px-4"
         >
           <h1 className="text-4xl md:text-6xl font-bold mb-6 tracking-wide">
@@ -65,7 +68,7 @@ export default function Home() {
         <motion.h2
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
+          transition={{ duration: 2 }}
           viewport={{ once: true }}
           className="text-3xl md:text-4xl font-bold text-center mb-12"
         >
@@ -112,7 +115,7 @@ export default function Home() {
         <motion.div
           initial={{ scale: 0.8, opacity: 0 }}
           whileInView={{ scale: 1, opacity: 1 }}
-          transition={{ duration: 0.8 }}
+          transition={{ duration: 2 }}
           viewport={{ once: true }}
           className="relative z-10 text-white text-center px-6"
         >

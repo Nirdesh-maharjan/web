@@ -1,6 +1,6 @@
 export default function Navbar() { 
     return (
-        <nav className="bg-black   p-6">
+        <nav className="   p-6">
             <div className="container mx-auto flex items-center justify-between">
                 <div className="text-white text-lg font-bold"><a href="/">Myapp</a></div>
                 <div>
